@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnggaranKu — Anggaran Keluarga Pratama</title>
+<meta name="description" content="AnggaranKu: situs anggaran rumah tangga Keluarga Pratama. Lacak pemasukan, pengeluaran, tagihan, dan tabungan bulan November 2026 — semua tersimpan di perangkat Anda.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard" aria-label="AnggaranKu — beranda">
+      <span class="brand-mark" aria-hidden="true">Rp</span>
+      <span class="brand-text">Anggaran<span class="brand-accent">Ku</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#/dashboard" data-nav="dashboard">Dasbor</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/tagihan" data-nav="tagihan">Tagihan</a>
+      <a href="#/tabungan" data-nav="tabungan">Tabungan</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+    </nav>
+    <p class="header-month">November 2026</p>
+  </div>
+</header>
+<main class="wrap">
+  <div id="app" aria-live="polite"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>AnggaranKu</strong> — anggaran rumah tangga Keluarga Pratama, November 2026.
+    Semua angka tersimpan di perangkat Anda (localStorage) dan tidak dikirim ke mana pun.</p>
+    <p class="footer-links">
+      <a href="#/dashboard">Dasbor</a> · <a href="#/anggaran">Anggaran</a> ·
+      <a href="#/tagihan">Tagihan</a> · <a href="#/tabungan">Tabungan</a> ·
+      <a href="#/laporan">Laporan</a>
+    </p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
